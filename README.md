@@ -44,6 +44,10 @@ These charts show what goes together with a higher fare. They don't prove what c
 | `Flight_Data.xlsb` | The data |
 | `Fare pricing prediction ppt.pptx` | The slides |
 
+## License
+
+MIT. See [LICENSE](LICENSE). The data belongs to its [Kaggle source](https://www.kaggle.com/datasets/chidinmaokonta/flight-price-prediction-dataset-freshly-cleaned).
+
 ---
 
 <p align="center">
