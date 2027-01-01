@@ -51,6 +51,5 @@ MIT. See [LICENSE](LICENSE). The data belongs to its [Kaggle source](https://www
 ---
 
 <p align="center">
-  👨‍💻 <b>Prepared by Deepak Prajapati</b><br>
-  <a href="https://deepak420-grandmaster.github.io/Deepak_Prajapati_portfolio.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/deepak-prajapati-695963204">LinkedIn</a> · <a href="https://github.com/Deepak420-GrandMaster">GitHub</a>
+  👨‍💻 <b>Prepared by Deepak Prajapati</b>
 </p>
